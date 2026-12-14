@@ -38,7 +38,7 @@ public class Algorithms {
     /**
      * Sorts a given non-null array
      *
-     * @param array to ber ordered
+     * @param array to be ordered
      * @throws IllegalArgumentException if the input array is null
      */
     public void sort(int[] array) {
@@ -51,14 +51,12 @@ public class Algorithms {
             int key = array[i];
             int j = i - 1;
 
-            while (j > 0 && array[j] > key) {
+            while (j >= 0 && array[j] > key) {
                 array[j + 1] = array[j];
-                j = j - 1;
+                j--;
             }
+
             array[j + 1] = key;
         }
     }
-
-
 }
-
